@@ -1,7 +1,11 @@
 import { NgModule } from '@angular/core';
 import { RouterModule, Routes } from '@angular/router';
 
-const routes: Routes = [];
+import { ChatJoinComponent } from './chat/chat-join/chat-join.component';
+
+const routes: Routes = [
+  { path: '', component: ChatJoinComponent },
+];
 
 @NgModule({
   imports: [RouterModule.forRoot(routes)],
