@@ -12,11 +12,13 @@ import { ScrollPanelModule } from 'primeng/scrollpanel';
 import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
 import { ChatJoinComponent } from './chat/chat-join/chat-join.component';
+import { ChatRoomComponent } from './chat/chat-room/chat-room.component';
 
 @NgModule({
   declarations: [
     AppComponent,
-    ChatJoinComponent
+    ChatJoinComponent,
+    ChatRoomComponent
   ],
   imports: [
     BrowserModule,
