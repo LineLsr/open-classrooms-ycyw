@@ -34,11 +34,11 @@ cd open-classrooms-ycyw
 ```
 
 ### 2. Database setup (MySQL)
-Create an empty database:
-```sql
-CREATE DATABASE ycyw_chat_poc CHARACTER SET utf8mb4;
+Run the schema script:
+```bash
+mysql -u root -p < database/creation_bdd.sql
 ```
-Credentials are read from `backend/src/main/resources/application.properties` (defaults to `root` / env-overridable via `DB_USERNAME` / `DB_PASSWORD`). Tables are created automatically on startup (`ddl-auto=update`) — no manual migration needed.
+This creates the `ycyw_chat_poc` database and its tables. Credentials are read from `backend/src/main/resources/application.properties` (defaults to `root` / env-overridable via `DB_USERNAME` / `DB_PASSWORD`).
 
 ### 3. Run the backend
 ```bash
