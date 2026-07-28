@@ -1,0 +1,23 @@
+<div class="chat-join">
+  <h2>Support client — Chat en direct (PoC)</h2>
+
+  <div class="field">
+    <label for="pseudo">Pseudo</label>
+    <input id="pseudo" type="text" pInputText [(ngModel)]="pseudo" placeholder="Votre pseudo" />
+  </div>
+
+  <div class="field">
+    <label for="role">Rôle</label>
+    <p-dropdown id="role" [options]="roles" [(ngModel)]="role" optionLabel="label" optionValue="value"
+      placeholder="Choisir un rôle"></p-dropdown>
+  </div>
+
+  <div class="field" *ngIf="isConseiller">
+    <label for="conversationId">Identifiant de conversation à rejoindre</label>
+    <input id="conversationId" type="number" pInputText [(ngModel)]="conversationId" placeholder="Ex : 1" />
+  </div>
+
+  <p-button label="Rejoindre le chat" [disabled]="!canSubmit || loading" (onClick)="submit()"></p-button>
+
+  <p class="error" *ngIf="errorMessage">{{ errorMessage }}</p>
+</div>
